@@ -4,4 +4,5 @@ __*PyAMI*__ - a [Python](http://www.python.org/) package for developing/testing 
 
 ## Site Map
 * [Introduction](https://github.com/capn-freako/PyAMI/wiki/Introduction)
+* [Package Contents](https://github.com/capn-freako/PyAMI/wiki/Package-Contents)
 * [Test Specification Grammar](https://github.com/capn-freako/PyAMI/wiki/Test-Specification-Grammar)
