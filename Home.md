@@ -2,5 +2,5 @@ Welcome to the PyAMI wiki!
 
 # Site Map
 
-[Introduction](http)
+[Introduction](https://github.com/capn-freako/PyAMI/wiki/Introduction)
 [Test Specification Grammar]()
