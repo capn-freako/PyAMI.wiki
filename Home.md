@@ -1,5 +1,5 @@
-PyAMI - a Python
+# __*PyAMI*__ - a [Python](http://www.python.org/) package for developing/testing [IBIS](http://www.vhdl.org/ibis/) _Algorithmic Modeling Interface_ (AMI) models
 
-# Site Map
+## Site Map
 * [Introduction](https://github.com/capn-freako/PyAMI/wiki/Introduction)
 * [Test Specification Grammar](https://github.com/capn-freako/PyAMI/wiki/Test-Specification-Grammar)
