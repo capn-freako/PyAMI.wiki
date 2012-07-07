@@ -35,6 +35,9 @@ And the resultant plot might look something like this:
 
 You might then go on to investigate the difference in the frequency response of the two versions, by taking the Fast Fourier Transform (FFT) of these impulse responses. Indeed, a myriad of opportunities for further investigation exist, due to the fact that you are working from the PyLab command prompt and have all the power of Python and its various libraries (in particular, [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/)) at your fingertips, _while the model is executing and in scope_.
 
+__Note) The remaining 2 operational modes described, below, do not yet function correctly.
+(Consider them the current "ToDo" list.)__
+
 # Batch mode execution, as part of a larger, scripted design test flow.
 
 The _ami_test_ module has been provided, as part of the PyAMI package, specifically to enable batch mode operation, as part of a larger, scripted/automated/unattended testing flow (i.e. - nightly regression testing). In order to support this mode of operation, ami_test has been given the following capabilities:
