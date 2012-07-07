@@ -2,7 +2,7 @@ _PyAMI_ is a [Python](http://www.python.org/) package for developing/testing [IB
 
 # Interactive use, from the [PyLab](http://www.scipy.org/PyLab) command prompt.
 
-To this end, classes have been created for the AMI model structure itself, as well as its initialization data, in order to encapsulate and store the data necessary for working with these models and obviate the need to continually retype redundant values at the PyLab command prompt. For instance, one can instantiate the _AMIModelInitializer_ class, use it to initialize an instance of the _AMIModel_ class, and then modify individual attributes, incrementally, re-initializing the model each time, in order to probe a new model's response to various initialization settings, without having to retype every piece of initialization data at every call of _amiInit_.
+To this end, classes have been created for the AMI model structure itself, as well as its initialization data, in order to encapsulate and store the data necessary for working with these models and obviate the need to continually retype redundant values at the PyLab command prompt. For instance, one can instantiate the _AMIModelInitializer_ class, use it to initialize an instance of the _AMIModel_ class, and then modify individual attributes, incrementally, re-initializing the model each time, in order to probe a new model's response to various initialization settings, without having to retype every piece of initialization data at every call of _initialize_.
 
 So, for instance, a typical session at the PyLab command prompt might resemble this:
 
@@ -16,19 +16,24 @@ In [5]: print theModel._msg.value
 **Warning** **SNR is only 0
 In [6]: plot theModel._wave
 -------> plot(theModel._wave)
-Out[7]: [<matplotlib.lines.Line2D object at 0xaee87ec>]
-In [8]: initData._initValues['ami_params_in'] = '(rootName (Mode 2))'
-In [9]: theModel.initialize(initData)
-In [10]: print theModel._msg.value
+Out[6]: [<matplotlib.lines.Line2D object at 0xaee87ec>]
+In [7]: initData._initValues['ami_params_in'] = '(rootName (Mode 2))'
+In [8]: theModel.initialize(initData)
+In [9]: print theModel._msg.value
 **Info** Configured 1 items through parameter string.
 **Warning** **SNR is only 0
-In [11]: plot theModel._wave
+In [10]: plot theModel._wave
 -------> plot(theModel._wave)
-Out[31]: [<matplotlib.lines.Line2D object at 0xaebe9ec>]
+Out[10]: [<matplotlib.lines.Line2D object at 0xaebe9ec>]
 ```
 
 And the resultant plot might look something like this:
 
+![PyLab Plot](pylab_plot.png)
+
+(Note the slight change in the impulse response, attributable to the change in the value of the _Mode_ parameter we made.)
+
+You might then go on to investigate the difference in the frequency response of the two versions, by taking the Fast Fourier Transform (FFT) of these impulse responses. Indeed, a myriad of opportunities for further investigation exist, due to the fact that you are working from the PyLab command prompt and have all the power of Python and its various libraries (in particular, [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/)) at your fingertips, _while the model is executing and in scope_.
 
 # Batch mode execution, as part of a larger, scripted design test flow.
 
@@ -40,4 +45,3 @@ The _ami_test_ module has been provided, as part of the PyAMI package, specifica
 # Interactive use, from its own Graphical User Interface (GUI).
 
 This mode of operation requires that the [Enthought Python Distribution (EPD)](http://www.enthought.com/products/epd_free.php) be installed and provides visual interactive model testing ability.
-
