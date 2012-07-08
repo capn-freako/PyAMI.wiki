@@ -33,3 +33,12 @@ If there are no errors reported, then the installation has succeeded.
 
 ## Adventuring Further
 Using the _Interactive use, from the PyLab command prompt_ section of the [Introduction](Introduction) page as a guide, try loading and exercising your own AMI DLL.
+
+## Contributing to the Development of PyAMI
+If you'd like to participate in the development of the Python source code for this package, clone this Git repository, as follows:
+
+> git clone git@github.com:capn-freako/PyAMI.git PyAMI
+
+and, when you're ready to push your improvements to this repository for all to enjoy:
+
+> git push
