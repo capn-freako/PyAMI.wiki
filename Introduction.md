@@ -7,7 +7,7 @@ To this end, classes have been created for the AMI model structure itself, as we
 So, for instance, a typical session at the PyLab command prompt might resemble this:
 
 ```pylab
-In [1]: import amimodel
+In [1]: import pyibisami.amimodel as amimodel
 In [2]: theModel = amimodel.AMIModel('theDLL.so')
 In [3]: initData = amimodel.AMIModelInitializer(ami_params_in='(rootName (Mode 1))')
 In [4]: theModel.initialize(initData)
