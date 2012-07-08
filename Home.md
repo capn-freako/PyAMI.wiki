@@ -3,6 +3,7 @@ __*PyAMI*__ - a [Python](http://www.python.org/) package for developing/testing 
 * Original Date: July 6, 2012
 
 ## Site Map
-* [Introduction](https://github.com/capn-freako/PyAMI/wiki/Introduction)
-* [Package Contents](https://github.com/capn-freako/PyAMI/wiki/Package-Contents)
-* [Test Specification Grammar](https://github.com/capn-freako/PyAMI/wiki/Test-Specification-Grammar)
+* [Introduction](Introduction)
+* [Getting Started](Getting-Started)
+* [Package Contents](Package-Contents)
+* [Test Specification Grammar](Test-Specification-Grammar)
