@@ -32,4 +32,4 @@ If there are no errors reported, then the installation has succeeded.
 
 
 ## Adventuring Further
-Using the _From a PyLab Command Prompt_ section of the Introduction page as a guide, try loading and exercising your own AMI DLL.
+Using the _Interactive use, from the PyLab command prompt_ section of the [Introduction](Introduction) page as a guide, try loading and exercising your own AMI DLL.
