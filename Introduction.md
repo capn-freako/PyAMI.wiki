@@ -14,16 +14,14 @@ In [4]: theModel.initialize(initData)
 In [5]: print theModel._msg.value
 **Info** Configured 1 items through parameter string.
 **Warning** **SNR is only 0
-In [6]: plot theModel._wave
--------> plot(theModel._wave)
+In [6]: plot(theModel._wave)
 Out[6]: [<matplotlib.lines.Line2D object at 0xaee87ec>]
 In [7]: initData._initValues['ami_params_in'] = '(rootName (Mode 2))'
 In [8]: theModel.initialize(initData)
 In [9]: print theModel._msg.value
 **Info** Configured 1 items through parameter string.
 **Warning** **SNR is only 0
-In [10]: plot theModel._wave
--------> plot(theModel._wave)
+In [10]: plot(theModel._wave)
 Out[10]: [<matplotlib.lines.Line2D object at 0xaebe9ec>]
 ```
 
