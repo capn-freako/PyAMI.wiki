@@ -18,7 +18,7 @@ Execute:
 ### On a Windows machine:
 Visit this link:
 
-[http://pypi.python.org/pypi?name=PyIBIS-AMI&version=0.1&:action=files](http://pypi.python.org/pypi?name=PyIBIS-AMI&version=0.1&:action=files)
+[http://pypi.python.org/pypi?name=PyIBIS-AMI&version=0.3&:action=files](http://pypi.python.org/pypi?name=PyIBIS-AMI&version=0.3&:action=files)
 
 and download and run the Windows installer.
 
