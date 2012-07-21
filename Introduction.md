@@ -71,15 +71,50 @@ And our suspicions are confirmed, as the spectral spike has shifted to 5 GHz, fo
 
 Indeed, a myriad of opportunities for further investigation exist, due to the fact that you are working from the PyLab command prompt and have all the power of Python and its various libraries (in particular, [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/)) at your fingertips, _while the model is executing and in scope_.
 
-__Note) The remaining 2 operational modes described, below, do not yet function correctly.
-(Consider them the current "ToDo" list.)__
-
 # Batch mode execution, as part of a larger, scripted design test flow.
 
-The _ami_test_ module has been provided, as part of the PyAMI package, specifically to enable batch mode operation, as part of a larger, scripted/automated/unattended testing flow (i.e. - nightly regression testing). In order to support this mode of operation, ami_test has been given the following capabilities:
+The _run_tests.py_ script has been provided, as part of the PyAMI package, specifically to enable batch mode operation, as part of a larger, scripted/automated/unattended testing flow (i.e. - nightly regression testing). In order to support this mode of operation, _run_tests.py_ has been designed to read the required testing actions from a separate file, written using a simple test specification grammar. (In fact, _run_tests.py_ will run any number of test files against a particular model.) This grammar uses the [EmPy](http://pypi.python.org/pypi/EmPy/3.1/) Python templating language and produces XML as its final output. The resultant XML is made more user friendly, via association with the _test_results.xsl_ XSLT style sheet, included in this package. If you'd like to view example _run_tests.py_ output, point your browser to the _test_results.xml_ file in the _pyibisami_ installation directory (typically, located in the _site_packages_ subdirectory of your Python installation).
 
-1. Mapping its input and output streams to _stdin_ and _stdout_, respectively, in order to facilitate operation as a component in a multi-command pipeline.
-2. Reading the required testing actions from a separate file, written using a simple test specification grammar.
+Refer to the example _*.em_ files, provided in the _tests_ subdirectory of the _pyibisami_ installation directory (typically, located in the _site_packages_ subdirectory of your Python installation), for examples of how to write test files.
+
+For quick help on the _run_tests.py_ script:
+```
+$ ./run_tests.py -h
+Usage: run_tests.py [options] [test1 [test2 ...]]
+
+     Run a series of tests on a AMI model DLL file. If no tests are
+specified on the command line, run all tests found in `test_dir'.     (See
+`-t' option.)
+
+Options:
+  -h, --help            show this help message and exit
+  -v, --version         Show program version info and exit.
+  -t TEST_DIR, --test_dir=TEST_DIR
+                        Sets the name of the directory from which tests are
+                        taken. (Default: tests)
+  -m MODEL, --model=MODEL
+                        Sets the AMI model DLL file name. (Default: libami.so)
+  -p PARAMS, --params=PARAMS
+                        Defines initial AMI parameters. Format:
+                        "{"<name1>":"<val1>","<name2>":"<val2>",...}"
+                        (Default: "{"root_name":"Arria_V_Rx"}")
+  -x XML_FILE, --xml_file=XML_FILE
+                        Sets the name of the XML output file. You should load
+                        this file into your Web browser, after program
+                        completion. (Default: test_results.xml)
+
+     Tests are written in the EmPy templating language, and produce XML
+output. (See the examples provided in the `tests' directory of the
+`pyibisami' Python package.)      Test results should be viewed by loading the
+XML output file into     a Web browser. By default, the XML output file refers
+to the supplied     XSLT file, `test_results.xsl'. It is possible that you may
+need to     copy this file from the pyibisami package directory to your local
+working directory, in order to avoid file loading errors in your     Web
+browser.
+```
+
+__Note) The remaining operational mode described, below, does not yet function correctly.
+(Consider it the current "ToDo" list.)__
 
 # Interactive use, from its own Graphical User Interface (GUI).
 
