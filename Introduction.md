@@ -73,12 +73,12 @@ Indeed, a myriad of opportunities for further investigation exist, due to the fa
 
 # Batch mode execution, as part of a larger, scripted design test flow.
 
-The _run_tests.py_ script has been provided, as part of the PyAMI package, specifically to enable batch mode operation, as part of a larger, scripted/automated/unattended testing flow (i.e. - nightly regression testing). In order to support this mode of operation, _run_tests.py_ has been designed to read the required testing actions from a separate file, written using a simple test specification grammar. (In fact, _run_tests.py_ will run any number of test files against a particular model.) This grammar uses the [EmPy](http://pypi.python.org/pypi/EmPy/3.1/) Python templating language and produces XML as its final output. The resultant XML is made more user friendly, via association with the _test_results.xsl_ XSLT style sheet, included in this package. If you'd like to view example _run_tests.py_ output, point your browser to the _test_results.xml_ file in the _pyibisami_ installation directory, typically, located in the _site-packages_ subdirectory of your personal Python installation, and findable, in any case, via the package *\_\_file\_\_* attribute. So, for instance, from a PyLab prompt on my own Linux machine:
+The _run_tests.py_ script has been provided, as part of the PyAMI package, specifically to enable batch mode operation, as part of a larger, scripted/automated/unattended testing flow (i.e. - nightly regression testing). In order to support this mode of operation, _run_tests.py_ has been designed to read the required testing actions from a separate file, written using a simple test specification grammar. (In fact, _run_tests.py_ will run any number of test files against a particular model.) This grammar uses the [EmPy](http://pypi.python.org/pypi/EmPy/3.1/) Python templating language and produces XML as its final output. The resultant XML is made more user friendly, via association with the _test_results.xsl_ XSLT style sheet, included in this package. If you'd like to view example _run_tests.py_ output, point your browser to the _test_results.xml_ file in the _pyibisami_ installation directory, typically, located in the _site-packages_ subdirectory of your personal Python installation, and findable, in any case, via the package *\_\_path\_\_* attribute. So, for instance, from a PyLab prompt on my own Linux machine:
 
 ```pylab
 In [1]: import pyibisami
-In [2]: pyibisami.__file__
-Out[2]: '/home/dbanas/.local/lib/python2.7/site-packages/PyIBIS_AMI-0.4-py2.7.egg/pyibisami/__init__.pyc'
+In [2]: pyibisami.__path__
+Out[2]: '/home/dbanas/.local/lib/python2.7/site-packages/PyIBIS_AMI-0.4-py2.7.egg/pyibisami'
 ```
 
 __Note) For some reason, trying to view local XML/XSLT doesn't work on Chrome, although it works with every other browser I've tried.__
