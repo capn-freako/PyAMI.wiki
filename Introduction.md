@@ -1,4 +1,4 @@
-_PyAMI_ is a [Python](http://www.python.org/) package for developing/testing [IBIS](http://www.vhdl.org/ibis/) _Algorithmic Modeling Interface_ (AMI) models. It has been designed for the following 3 modes of operation:
+_PyAMI_ is a [Python](http://www.python.org/) project containing Python packages, intended for use in developing/testing [IBIS](http://www.vhdl.org/ibis/) _Algorithmic Modeling Interface_ (AMI) models. Currently, there is just one package included in the PyAMI project, named _pyibisami_. The pyibisami package has been designed for the following 3 modes of operation:
 
 # Interactive use, from the [PyLab](http://www.scipy.org/PyLab) command prompt.
 
