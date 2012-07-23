@@ -8,20 +8,10 @@
 and download the appropriate installer for your system. Then launch it and follow the prompts.
 
 ## Installing the PyAMI Package
-### From a Linux or MacOS command prompt:
+### From a Linux/Unix, MacOS, or Windows command prompt:
 Execute:
 
-> sudo easy_install PyIBIS-AMI
-
-(You'll need administrative access for this. Alternatively, you can learn how to set things up for non-admin. installation of additional Python packages, but that's beyond the scope of this quick "HowTo".)
-
-### On a Windows machine:
-Visit this link:
-
-[http://pypi.python.org/pypi?name=PyIBIS-AMI&version=0.3&:action=files](http://pypi.python.org/pypi?name=PyIBIS-AMI&version=0.3&:action=files)
-
-and download and run the Windows installer.
-
+> easy_install --user -U PyIBIS-AMI
 
 ## Testing the PyAMI Package Installation
 From a PyLab command prompt (or, equivalent), execute:
