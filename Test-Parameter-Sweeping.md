@@ -39,6 +39,6 @@ Each configuration block (The example, above, contains exactly one configuration
 
 and will correspond to one test run (i.e. - one entry in the *Test Summary* table), in the final output.
 
-The two dictionaries define the *User Mode* and *Reserved* AMI parameters, respectively, to be used for a particular test run.
+The two dictionaries define the *Model Specific* and *Reserved* AMI parameters, respectively, to be used for a particular test run.
 
 In addition to passing a single file name to the *-p* option of the *run_tests.py* command, one may, alternatively, pass a directory name. In this case, all files in the specified directory having a '.run' extension will be used for parameter sweeping, for each requested test. In this case, each possible combination of test and parameter sweep definition file will create an entry in the *Test Summary* table of the final report.
