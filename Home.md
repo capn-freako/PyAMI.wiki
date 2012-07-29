@@ -7,3 +7,4 @@ __*PyAMI*__ - a [Python](http://www.python.org/) package for developing/testing 
 * [Getting Started](wiki/Getting-Started)
 * [Package Contents](wiki/Package-Contents)
 * [Test Specification Grammar](wiki/Test-Specification-Grammar)
+* [Test Parameter Sweeping](wiki/Test-Parameter-Sweeping)
