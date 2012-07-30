@@ -23,6 +23,10 @@ cla()
 for cfg in data:
     cfg_name = cfg[0]
     params = cfg[1]
+    if(len(cfg) > 2):
+        reference = ref_dir + '/' + name.split()[0] + '/' + cfg[2]
+    else:
+        reference = None
     initializer = ami.AMIModelInitializer(params[0])
     items = params[1].items()
     items.sort(reverse=True)
@@ -36,7 +40,13 @@ for cfg in data:
     h = model.initOut
     T = model.sample_interval
     t = [i * T for i in range(len(h))]
-    plot(t, h, label=cfg_name)
+    rgb_main, rgb_ref = plot_colors.next()
+    color_main = "#%02X%02X%02X" % (rgb_main[0] * 0xFF, rgb_main[1] * 0xFF, rgb_main[2] * 0xFF)
+    color_ref = "#%02X%02X%02X" % (rgb_ref[0] * 0xFF, rgb_ref[1] * 0xFF, rgb_ref[2] * 0xFF)
+    plot(t, h, label=cfg_name, color=color_main)
+    if(reference):
+        r = ami.getImpulse(reference, T)
+        plot(t, r, label=cfg_name+'_ref', color=color_ref)
 title('Model Impulse Response')
 xlabel('Time (sec.)')
 legend()
@@ -62,8 +72,9 @@ Note the following features of the XML used in the PyAMI framework:
 
 The following global variables are initialized by the calling system and provided to the embedded Python:
 
-* name - The name of the test run.
+* name - The name of the test run, formatted as: \<test name\> (\<param. config. id\>).
 * model - The uninitialized AMIModel instance. The DLL has been loaded and the 3 AMI functions bound.
-* data - The list of parameter configuration blocks for this test. Each configuration block consists of a 2-tuple containing a string label and a pair of dictionaries, which contain the *Model Specific* and *Reserved* AMI parameters, respectively. (See the [Test Parameter Sweeping page](wiki/Test-Parameter-Sweeping) for more detail.)
+* data - The list of parameter configuration blocks for this test. Each configuration block consists of a tuple containing, at least, a string label and a pair of dictionaries, which contain the *Model Specific* and *Reserved* AMI parameters, respectively. (See the [Test Parameter Sweeping page](Test-Parameter-Sweeping) for more detail.) Optionally, a third item may be added to the tuple, which is the name of a reference waveform file to be included in the plot, color-coded so as to match this particular test output waveform. (See *plot_colors*, below.)
 * plot_names - A generator of unique plot file names, guaranteed not to cause an overwrite of any other saved plot file needed by the final report. In order to generate the next unique plot file name, call 'plot_names.next()'.
+* plot_colors - A generator of unique plot color pairs, which evenly span the color hue space and provide one fully bright, fully saturated color, for model output, and another of the same hue, but half saturated, half bright, for the reference waveform. In order to generate the next unique plot color pair, call 'plot_colors.next()'.
 * description - A description of this test.
