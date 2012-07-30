@@ -1,4 +1,4 @@
-Tests are specified, using [EmPy](http://www.alcyone.com/software/empy/), a Python embedding/templating package. Test definition files must have a '*.em' extension. Tests should be designed to be generic, having applicability to many different models. They should NOT contain model specific parameter definitions, for instance. These should, instead, go into parameter sweep definition files. (See the [Test Parameter Sweeping](wiki/Test-Parameter-Sweeping) page of this WiKi.)
+Tests are specified, using [EmPy](http://www.alcyone.com/software/empy/), a Python embedding/templating package. Test definition files must have a '*.em' extension. Tests should be designed to be generic, having applicability to many different models. They should NOT contain model specific parameter definitions, for instance. These should, instead, go into parameter sweep definition files. (See the [Test Parameter Sweeping](Test-Parameter-Sweeping) page of this WiKi.)
 
 Test definition files are, essentially, XML containing some embedded Python. A typical test file might look like this:
 
