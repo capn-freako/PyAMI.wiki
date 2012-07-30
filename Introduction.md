@@ -89,7 +89,7 @@ Out[2]: '/home/dbanas/.local/lib/python2.7/site-packages/PyIBIS_AMI-0.4-py2.7.eg
 
 __Note) For some reason, trying to view local XML/XSLT doesn't work on Chrome, although it works with every other browser I've tried.__
 
-Refer to the example _tests/*.em_ and _test_runs/*.run_ files, provided in the _pyibisami_ installation directory, for examples of how to write test and parameter sweep files, respectively. And refer to the [Test Specification Grammar](wiki/Test-Specification-Grammar) page of this WiKi, for more details.
+Refer to the example _tests/*.em_ and _test_runs/*.run_ files, provided in the _pyibisami_ installation directory, for examples of how to write test and parameter sweep files, respectively. And refer to the [Test Specification Grammar](Test-Specification-Grammar) page of this WiKi, for more details.
 
 For quick help on the _run_tests.py_ script:
 ```bash
