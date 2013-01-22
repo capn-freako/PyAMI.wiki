@@ -34,7 +34,7 @@ And the resultant plot might look something like this:
 We weren't expecting that ringing in the impulse response. So, we take the Fast Fourier Transform (FFT) of it, in order to look at its spectral content:
 
 ```pylab
-In [20]: H1 = fft(h1)
+In [20]: H1 = fft.fft(h1)
 In [32]: cla()
 In [33]: f = [i * (1/theModel.sample_interval) / len(t) for i in range(len(t) / 2)]
 In [40]: plot(f, abs(H1[:len(H1)/2]))
@@ -60,7 +60,7 @@ Aha! We were running at 10 Gbps. So, the spike could be related to our bit rate.
 In [44]: initData.bit_time = 2e-10
 In [45]: theModel.initialize(initData)
 In [46]: h2 = theModel.initOut
-In [51]: H2 = fft(h2)
+In [51]: H2 = fft.fft(h2)
 In [52]: cla()
 In [53]: plot(f, abs(H2[:len(H2)/2]))
 Out[53]: [<matplotlib.lines.Line2D object at 0xaf040ac>]
