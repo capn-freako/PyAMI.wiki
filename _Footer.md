@@ -1,1 +1,1 @@
-_PyAMI _by David Banas
+_PyAMI_ by David Banas
