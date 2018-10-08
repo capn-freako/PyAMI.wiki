@@ -5,6 +5,7 @@ _PyAMI_ is a [Python](http://www.python.org/) project containing Python packages
 - [GUI](#GUI)
 
 <a name="Interactive"/>
+
 # Interactive use, from the [PyLab](http://www.scipy.org/PyLab) command prompt.
 
 To this end, classes have been created for the AMI model structure itself, as well as its initialization data, in order to encapsulate and store the data necessary for working with these models and obviate the need to continually retype redundant values at the PyLab command prompt. For instance, one can instantiate the _AMIModelInitializer_ class, use it to initialize an instance of the _AMIModel_ class, and then modify individual attributes, incrementally, re-initializing the model each time, in order to probe a new model's response to various initialization settings, without having to retype every piece of initialization data at every call of _initialize_.
@@ -77,6 +78,7 @@ And our suspicions are confirmed, as the spectral spike has shifted to 5 GHz, fo
 Indeed, a myriad of opportunities for further investigation exist, due to the fact that you are working from the PyLab command prompt and have all the power of Python and its various libraries (in particular, [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/)) at your fingertips, _while the model is executing and in scope_.
 
 <a name="Batch"/>
+
 # Batch mode execution, as part of a larger, scripted design test flow.
 
 The _run_tests.py_ script has been provided, as part of the PyAMI package, specifically to enable batch mode operation, as part of a larger, scripted/automated/unattended testing flow (i.e. - nightly regression testing). In order to support this mode of operation, _run_tests.py_ has been designed to read the required testing actions from a separate file, written using a simple test specification grammar. (In fact, _run_tests.py_ will run any number of test files against a particular model, and allow any number of parameter sweeps per test.) This grammar uses the [EmPy](http://pypi.python.org/pypi/EmPy/3.1/) Python templating language and produces XML as its final output. The resultant XML is made more user friendly, via association with the _test_results.xsl_ XSLT style sheet, included in this package. If you'd like to view example _run_tests.py_ output, point your browser to the _test_results.xml_ file in the _pyibisami_ installation directory, typically, located in the _site-packages_ subdirectory of your personal Python installation, and findable, in any case, via the package *\_\_path\_\_* attribute. So, for instance, from a PyLab prompt on my own Linux machine:
@@ -107,6 +109,7 @@ Options:
 ```
 
 <a name="GUI"/>
+
 __Note) The remaining operational mode described, below, does not yet function correctly.
 (Consider it the current "ToDo" list.)__
 
