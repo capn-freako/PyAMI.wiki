@@ -1,4 +1,7 @@
 ## Modules
+
+[View API/Developer's documentation.](https://htmlpreview.github.io/?https://github.com/capn-freako/PyAMI/blob/master/docs/build/html/index.html)
+
 The PyAMI package includes the following modules:
 
 (Under construction; please, pardon our mess.)
