@@ -4,10 +4,11 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 
 ## News
 
-- **v3.3** released.
+- **v4.1.1** released.
 
-    This release introduces support for Python 3 and was done in conjunction w/ a similar effort to make *PyBERT* Python 3 compatible.
-    Many thanks to **David Patterson** for driving this Python 2=>3 conversion for both projects!
+    This release implements single source versioning.
+The `pyproject.toml` file is now the sole source for version information.
+(See [_PyBERT_ Issue 125](https://github.com/capn-freako/PyBERT/issues/125) for more details.)
 
 ## Site Map
 * [Introduction](wiki/Introduction)
