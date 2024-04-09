@@ -4,11 +4,9 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 
 ## News
 
-- **v4.1.1** released.
+- **v5.1.2** released.
 
-    This release implements single source versioning.
-The `pyproject.toml` file is now the sole source for version information.
-(See [_PyBERT_ Issue 125](https://github.com/capn-freako/PyBERT/issues/125) for more details.)
+    [This release](https://github.com/capn-freako/PyAMI/releases/tag/v5.1.2) brings the underlying GUI machinery up-to-date.
 
 ## Site Map
 * [Introduction](wiki/Introduction)
