@@ -1,6 +1,6 @@
 ## Modules
 
-[View API/Developer's documentation.](https://htmlpreview.github.io/?https://github.com/capn-freako/PyAMI/blob/master/docs/build/html/index.html)
+[View API User's documentation.](https://pyibis-ami.readthedocs.io/en/latest/index.html)
 
 The PyAMI package includes the following modules:
 
@@ -53,18 +53,3 @@ Docstring:
 
 In [4]: 
 ```
-
-### amimodel
-#### Description
-#### Data Members
-#### Methods
-
-### ami_test
-#### Description
-#### Data Members
-#### Methods
-
-### amimodelgui
-#### Description
-#### Data Members
-#### Methods
