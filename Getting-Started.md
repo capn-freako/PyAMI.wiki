@@ -1,28 +1,42 @@
-## Installing Python
-(Skip this step, if you've already got Python installed on your machine.)
+**Note:** This package is now `Pip`-installable; no more Anaconda!
 
-1. Visit this link:
+## Installing the _PyIBIS-AMI_ Package
 
-[Anaconda Download](https://www.anaconda.com/products/distribution)
+**Note to _PyBERT_ users:** If you have _PyBERT_ installed then you already have _PyIBIS-AMI_ installed.
+However, it is installed, via `Conda`.
+You may also want it installed in your `Pip` environment.
+If so then continue on.
 
-and download the appropriate installer for your system.
-Then launch it and follow the prompts.
+### Installing into a Python _virtual environment_
 
-## Installing the _PyAMI_ Package
+**Note:** This is the recommended approach.
 
-**Note to _PyBERT_ users:** If you have _PyBERT_ installed then you already have _PyAMI_ installed.
+Using this approach, you will protect your existing system Python installation from any side effects of installing this package.
 
-**Note to _Windows_ users:** Be sure to use the _Anaconda Command Prompt_, not the normal Windows command prompt, for the following!
+From your command prompt of choice:
 
-From your _Anaconda Command Prompt_:
+1. `python3 -m venv ~/.venv/pyibisami`
 
-`conda install -c dbanas -c defaults pyibis-ami`
+2. `. ~/.venv/pyibisami/bin/activate` (on Windows: `. ~/.venv/pyibisami/Scripts/activate`)
 
-## Testing the _PyAMI_ Package Installation
+    - At this point, you should start seeing "(pyibisami)" appear at the beginning of your command prompt, indicating that your new `pyibisami` Python virtual environment has been activated.
 
-From your _Anaconda Command Prompt_:
+3. `pip install pyibis-ami`
 
-`import pyibisami.amimodel`
+### Installing into your system Python environment
+
+**Note:** This is _not_ recommended!
+It is _much_ safer to use a virtual environment to isolate this package from your system Python installation.
+
+From your command prompt of choice:
+
+`pip install pyibis-ami`
+
+## Testing the _PyIBIS-AMI_ Package Installation
+
+From your command prompt of choice:
+
+`python -c "import pyibisami`
 
 If there are no errors reported, then the installation has succeeded.
 
