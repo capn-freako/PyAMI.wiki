@@ -75,7 +75,7 @@ Out[55]: <matplotlib.text.Text object at 0xb4bd3ac>
 
 And our suspicions are confirmed, as the spectral spike has shifted to 5 GHz, following the change of bit rate to 5 Gbps. (The spikes at 10 and 15 GHz are, no doubt, the second and third harmonics of the 5 GHz fundamental. And the only reason we didn't see harmonics in the previous case is the second, at 20 GHz, was just off screen to the right.)
 
-Indeed, a myriad of opportunities for further investigation exist, due to the fact that you are working from the PyLab command prompt and have all the power of Python and its various libraries (in particular, [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/)) at your fingertips, _while the model is executing and in scope_.
+Indeed, myriad opportunities for further investigation exist, due to the fact that you are working from the PyLab command prompt and have all the power of Python and its various libraries (in particular, [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/)) at your fingertips, _while the model is executing and in scope_.
 
 <a name="Batch"/>
 
