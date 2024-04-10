@@ -1,6 +1,6 @@
 ## Modules
 
-[View API User's documentation.](https://pyibis-ami.readthedocs.io/en/latest/index.html)
+[View API Users documentation.](https://pyibis-ami.readthedocs.io/en/latest/index.html)
 
 The PyAMI package includes the following modules:
 
