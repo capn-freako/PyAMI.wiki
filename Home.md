@@ -4,9 +4,9 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 
 ## News
 
-- **v5.1.2** released.
+- **v6.2.0** released.
 
-    [This release](https://github.com/capn-freako/PyAMI/releases/tag/v5.1.2) brings the underlying GUI machinery up-to-date and makes the package `Pip`-installable.
+    [This release](https://github.com/capn-freako/PyAMI/releases/tag/v6.2.0) makes substantial improvements to IBIS-AMI `GetWave()` processing.
 
 ## Site Map
 * [Introduction](wiki/Introduction)
