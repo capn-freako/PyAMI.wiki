@@ -51,3 +51,4 @@ If you want to test a new IBIS-AMI model then follow these steps:
 
     ![Jupyter notebook screenshot](img/open_notebook.png)
 
+    ![Openning the notebook](img/open_notebook2.png)
