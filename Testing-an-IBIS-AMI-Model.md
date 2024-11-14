@@ -52,3 +52,8 @@ If you want to test a new IBIS-AMI model then follow these steps:
     ![Jupyter notebook screenshot](img/open_notebook.png)
 
     ![Openning the notebook](img/open_notebook2.png)
+
+6. Change the IBIS-AMI model filename, as well as any other required parameters, as appropriate:
+
+    ![Identifying the correct model.](img/model_id.png)
+
