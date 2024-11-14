@@ -61,3 +61,7 @@ If you want to test a new IBIS-AMI model then follow these steps:
 
     ![Launch the notebook.](img/run_notebook.png)
 
+    **Note:** Three times during the notebook run you will need to respond to a GUI applet, which allows you to configure the model.
+    The applet doesn't always assume frontal focus, as it should.
+    So, if the notebook appears to have stalled, check your task bar for a Python-looking icon and select it.
+    Then, configure your model as you like and click `OK`, in order to continue the notebook execution.
