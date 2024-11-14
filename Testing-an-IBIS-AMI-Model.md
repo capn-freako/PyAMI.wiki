@@ -38,3 +38,16 @@ If you want to test a new IBIS-AMI model then follow these steps:
 
     ![Copy - step 2](img/copy2.png)
 
+4. Launch the _Jupyter Notebook_ server from within your working directory:
+
+    ```
+    (ibisami-checker)
+    $ jupyter lab
+    [I 2024-11-14 08:48:22.700 ServerApp] jupyter_lsp | extension was successfully linked.
+    {snip}
+    ```
+
+5. Open the `IBIS_AMI_Checker.ipynb` notebook:
+
+    ![Jupyter notebook screenshot](img/open_notebook.png)
+
