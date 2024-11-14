@@ -57,3 +57,7 @@ If you want to test a new IBIS-AMI model then follow these steps:
 
     ![Identifying the correct model.](img/model_id.png)
 
+7. Run the notebook:
+
+    ![Launch the notebook.](img/run_notebook.png)
+
