@@ -11,6 +11,7 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 ## Site Map
 * [Introduction](wiki/Introduction)
 * [Getting Started](wiki/Getting-Started)
+* [Testing an IBIS-AMI Model](wiki/Testing-an-IBIS-AMI-Model)
 * [Package Contents](wiki/Package-Contents)
 * [Test Specification Grammar](wiki/Test-Specification-Grammar)
 * [Test Parameter Sweeping](wiki/Test-Parameter-Sweeping)
