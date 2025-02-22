@@ -4,9 +4,9 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 
 ## News
 
-- **v6.2.0** released.
+- **v6.2.1** released.
 
-    [This release](https://github.com/capn-freako/PyAMI/releases/tag/v6.2.0) makes substantial improvements to IBIS-AMI `GetWave()` processing.
+    [This release](https://github.com/capn-freako/PyAMI/releases/tag/v6.2.1) adds a new command: `run-notebook`, which allows batch mode testing of IBIS-AMI models, using the new _Jupyter_ notebook.
 
 ## Site Map
 * [Introduction](wiki/Introduction)
