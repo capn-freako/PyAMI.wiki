@@ -6,11 +6,11 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 
 - **v6.2.2** released.
 
-    - This release fixes a breakage caused by v6.2.1, wrt/ testing IBIS-AMI models generated using the [_ibisami_ GitHub repo.](https://github.com/capn-freako/ibisami/wiki)
+    - [This release](https://github.com/capn-freako/PyAMI/releases/tag/v6.2.2) fixes a breakage caused by v6.2.1, wrt/ testing IBIS-AMI models generated using the [_ibisami_ GitHub repo.](https://github.com/capn-freako/ibisami/wiki)
 
 - v6.2.1 released.
 
-    [This release](https://github.com/capn-freako/PyAMI/releases/tag/v6.2.1) adds a new command: `run-notebook`, which allows batch mode testing of IBIS-AMI models, using the new _Jupyter_ notebook.
+    - [This release](https://github.com/capn-freako/PyAMI/releases/tag/v6.2.1) adds a new command: `run-notebook`, which allows batch mode testing of IBIS-AMI models, using the new _Jupyter_ notebook.
 
 ## Site Map
 * [Introduction](wiki/Introduction)
