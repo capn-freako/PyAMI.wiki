@@ -4,6 +4,10 @@ __*PyIBIS-AMI*__ - a [Python](http://www.python.org/) package for developing/tes
 
 ## News
 
+- [2025-10-18] **v7.2.7** released.
+
+    - [This release](https://github.com/capn-freako/PyAMI/releases/tag/v7.2.7) fixes the use of negative tap indices in AMI files.
+
 - **v7.2.5** released.
 
     - [This release](https://github.com/capn-freako/PyAMI/releases/tag/v7.2.5) contains several miscellaneous fixes accumulated while making the v9.1.2 release of _PyBERT_.
